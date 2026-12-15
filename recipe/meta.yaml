@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.management
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f19c62b2c73fc051058da3754dd78853a0257d2fffa0c089619ecf9169fa52fb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
